@@ -79,3 +79,6 @@ local_config.json
 *.lib
 *.exp
 *.obj
+
+# Local video generation workspace
+brag-output/

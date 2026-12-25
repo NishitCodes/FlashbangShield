@@ -10,6 +10,14 @@
 
 Unlike legacy gamma-stepping utilities, Flashbang Shield uses a **zero-distortion layered optical overlay (`WS_EX_LAYERED | WS_EX_TRANSPARENT`)** coupled with a **hardware-accelerated 60 FPS DXGI Desktop Duplication pipeline** and **biologically-tuned asymmetric easing** to protect your eyes with zero perceptible lag.
 
+<p align="center">
+  <a href="docs/assets/FlashbangShield-Promo.mp4">
+    <img src="docs/assets/promo.gif" alt="Flashbang Shield — 20s Product Demo" width="100%" />
+  </a>
+  <br />
+  <sub><em>20-second preview — <a href="https://raw.githubusercontent.com/NishitCodes/FlashbangShield/main/docs/assets/FlashbangShield-Promo.mp4">Download full 1080p HD video with audio (MP4)</a></em></sub>
+</p>
+
 ---
 
 ## 🚀 Downloads & Direct Installation
